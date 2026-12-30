@@ -47,3 +47,13 @@ configFiles
 
 # Ignore local knowledge database
 kb_database.md
+# TypeScript cache
+*.tsbuildinfo
+
+# Environment variables
+.env.*
+!.env.example
+.env.local
+
+# Nesting, Graphify & AI Agents
+git
